@@ -1,0 +1,20 @@
+{
+  "name": "tinker_cookbook",
+  "package": "tinker_cookbook",
+  "version": "1.0.0",
+  "title": "مكتبة tinker_cookbook — مكتبة tinker_cookbook للغة APL للغة APL",
+  "description": "مكتبة tinker_cookbook للغة APL. كلمات عربية للغة APL تلف حزمة tinker_cookbook.",
+  "entry": "tinker_cookbook_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tinker_cookbook"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tinker_cookbook"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tinker_cookbook"
+}
