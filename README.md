@@ -24,11 +24,10 @@ pip install tinker_cookbook
 
 ## الكلمات اللي بتضيفها
 
-**1365 عنصراً عربياً** (الدوال: 1290، الثوابت: 75).
+**1364 عنصراً عربياً** (الدوال: 1289، الثوابت: 75).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `تينكير_كوكبوك_اوديو_بروسيسينج_وتيلس_اوديو_جزء_إلى_ينبوت_اوديو` | `tinker_cookbook.audio_processing_utils.audio_part_to_input_audio` | دالة |
 | `تينكير_كوكبوك_بريفيرينك_أنواع_بريفيرينك_موديل` | `tinker_cookbook.preference.types.PreferenceModel` | دالة |
 | `تينكير_كوكبوك_بريفيرينك_أنواع_بريفيرينك_موديل_بويلدير` | `tinker_cookbook.preference.types.PreferenceModelBuilder` | دالة |
 | `تينكير_كوكبوك_بريفيرينك_أنواع_بريفيرينك_موديل_بويلدير_فروم_تشات_رينديرير` | `tinker_cookbook.preference.types.PreferenceModelBuilderFromChatRenderer` | دالة |
