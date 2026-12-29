@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tinker_cookbook للغة APL
 
 مكتبة tinker_cookbook للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tinker_cookbook`.
